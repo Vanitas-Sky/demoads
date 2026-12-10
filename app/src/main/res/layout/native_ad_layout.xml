@@ -4,46 +4,33 @@
     android:id="@+id/native_ad_view"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:background="#F5F5F5"
-    android:padding="12dp">
+    android:background="#FFFFFF"
+    android:padding="16dp">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
-        <!-- Badge Anuncio -->
-        <TextView
-            android:id="@+id/ad_attribution"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:background="#FFCC00"
-            android:paddingHorizontal="6dp"
-            android:paddingVertical="2dp"
-            android:text="Anuncio"
-            android:textColor="#000000"
-            android:textSize="12sp"
-            android:textStyle="bold" />
-
-        <!-- Encabezado con Icono y Titulo/Cuerpo -->
+        <!-- Fila superior: Badge Patrocinado + Icono de marca -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
             android:orientation="horizontal">
 
             <ImageView
                 android:id="@+id/ad_app_icon"
-                android:layout_width="48dp"
-                android:layout_height="48dp"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
                 android:adjustViewBounds="true"
-                android:contentDescription="Icono de anuncio"
+                android:contentDescription="Icono de patrocinador"
                 tools:src="@tools:sample/avatars" />
 
             <LinearLayout
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
+                android:layout_marginStart="12dp"
                 android:layout_weight="1"
                 android:orientation="vertical">
 
@@ -51,41 +38,56 @@
                     android:id="@+id/ad_headline"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:textColor="#000000"
+                    android:textColor="#0F172A"
                     android:textSize="16sp"
                     android:textStyle="bold"
                     tools:text="Título del Anuncio Nativo" />
 
                 <TextView
-                    android:id="@+id/ad_body"
-                    android:layout_width="match_parent"
+                    android:id="@+id/ad_attribution"
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:ellipsize="end"
-                    android:maxLines="2"
-                    android:textColor="#555555"
-                    android:textSize="12sp"
-                    tools:text="Descripción del anuncio nativo de prueba de AdMob." />
+                    android:background="#FEF3C7"
+                    android:paddingHorizontal="6dp"
+                    android:paddingVertical="1dp"
+                    android:text="Patrocinado"
+                    android:textColor="#D97706"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
             </LinearLayout>
         </LinearLayout>
 
-        <!-- MediaView (Imagen/Video del Anuncio) -->
+        <!-- Descripción corta del anuncio -->
+        <TextView
+            android:id="@+id/ad_body"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:ellipsize="end"
+            android:maxLines="3"
+            android:textColor="#475569"
+            android:textSize="14sp"
+            tools:text="Esta es la descripción detallada del anuncio integrado de forma nativa dentro del feed de la aplicación." />
+
+        <!-- MediaView (Imagen o Video de AdMob) -->
         <com.google.android.gms.ads.nativead.MediaView
             android:id="@+id/ad_media"
             android:layout_width="match_parent"
-            android:layout_height="180dp"
-            android:layout_marginTop="8dp" />
+            android:layout_height="200dp"
+            android:layout_marginTop="12dp" />
 
-        <!-- Botón Call to Action -->
+        <!-- Botón Call to Action amplio -->
         <Button
             android:id="@+id/ad_call_to_action"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:backgroundTint="#1976D2"
+            android:layout_height="48dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#2563EB"
             android:textColor="#FFFFFF"
             android:textSize="14sp"
-            tools:text="Instalar / Abrir" />
+            android:textStyle="bold"
+            tools:text="Ver más información" />
 
     </LinearLayout>
 
