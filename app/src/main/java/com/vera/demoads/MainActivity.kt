@@ -48,7 +48,7 @@ import com.google.android.gms.ads.nativead.NativeAdView
 import com.vera.demoads.ui.theme.DemoAdsTheme
 
 private const val TAG = "MainActivity"
-private const val NATIVE_AD_UNIT_ID = "ca-app-pub-394025609942544/2247696110"
+private const val NATIVE_AD_UNIT_ID = "ca-app-pub-3940256099942544/2247696110"
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
